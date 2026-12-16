@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 2487 >> stream
+0.85 0.88 0.92 RG 1 w 50 708 m 562 708 l S
+0.85 0.88 0.92 RG 0.6 w 50 680 m 562 680 l S
+0.85 0.88 0.92 RG 0.6 w 50 616 m 562 616 l S
+0.85 0.88 0.92 RG 0.6 w 50 482 m 562 482 l S
+0.85 0.88 0.92 RG 0.6 w 50 315 m 562 315 l S
+BT /F2 18 Tf 50 750 Td (RAHUL TELI) Tj ET
+BT /F1 10 Tf 50 732 Td (Junior Frontend Developer  |  +91-9143131646  |  rahulteli740@gmail.com) Tj ET
+BT /F1 10 Tf 50 718 Td (LinkedIn: linkedin.com/in/telirahul16  |  GitHub: github.com/telirahul16) Tj ET
+BT /F2 12 Tf 50 686 Td (EDUCATION) Tj ET
+BT /F2 10.5 Tf 50 668 Td (Silver Oak University - Ahmedabad, Gujarat, India) Tj ET
+BT /F1 10 Tf 50 653 Td (Bachelor of Computer Applications \(BCA\)  |  CGPA: 8.05  |  2023 - 2026) Tj ET
+BT /F2 12 Tf 50 622 Td (EXPERIENCE) Tj ET
+BT /F2 10.5 Tf 50 604 Td (Learnsy Academy \(Remote\) - Full Stack Developer Internship) Tj ET
+BT /F1 10 Tf 50 589 Td (22 August 2025 - 22 October 2025) Tj ET
+BT /F1 9.5 Tf 62 574 Td (- Built responsive web interfaces and reusable UI components with React and Tailwind CSS.) Tj ET
+BT /F2 10.5 Tf 50 550 Td (Sahana System Limited - Artificial Intelligence and Data Management in ERP) Tj ET
+BT /F1 10 Tf 50 535 Td (17 June 2024 - 1 August 2024) Tj ET
+BT /F1 9.5 Tf 62 520 Td (- Worked on ERP workflows, structured data management, and AI-assisted business processes.) Tj ET
+BT /F2 12 Tf 50 488 Td (PROJECTS) Tj ET
+BT /F2 10.5 Tf 50 470 Td (Nike Product Store \(React, Vite, Tailwind CSS, JavaScript\)) Tj ET
+BT /F1 9.5 Tf 62 455 Td (- Responsive e-commerce storefront with modular product cards and interactive variant selection.) Tj ET
+BT /F2 10.5 Tf 50 433 Td (MakeMyTrip - Responsive Travel Website \(HTML, CSS, JavaScript, Tailwind CSS\)) Tj ET
+BT /F1 9.5 Tf 62 418 Td (- Travel booking UI with smooth navigation, destination search, and flight/hotel sections.) Tj ET
+BT /F1 9.5 Tf 62 404 Td (- Live: https://make-my-trip1.netlify.app/) Tj ET
+BT /F2 10.5 Tf 50 382 Td (Resume Categorization using NLP \(Python, NLP, Scikit-learn, Pandas, NLTK\)) Tj ET
+BT /F1 9.5 Tf 62 367 Td (- Automated resume domain classifier using text preprocessing, TF-IDF, and ML models.) Tj ET
+BT /F1 9.5 Tf 62 353 Td (- Live: https://resume-categories.streamlit.app/) Tj ET
+BT /F2 12 Tf 50 321 Td (SKILLS) Tj ET
+BT /F1 10 Tf 50 303 Td (Languages & Frameworks: HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, React.js, Python) Tj ET
+BT /F1 10 Tf 50 288 Td (Databases: MongoDB, MySQL) Tj ET
+BT /F1 10 Tf 50 273 Td (Tools & Technologies: Git / GitHub, UI/UX, Vite) Tj ET
+endstream
+endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002790 00000 n 
+0000002860 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+2935
+%%EOF

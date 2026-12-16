@@ -1,0 +1,39 @@
+import makemytripPreview from '../assets/projects/makemytrip-preview.svg';
+import nikePreview from '../assets/projects/nike-store-preview.svg';
+import nlpResumePreview from '../assets/projects/nlp-resume-preview.svg';
+
+export const projects = [
+  {
+    id: 'nike-product-store',
+    title: 'Nike Product Store',
+    filter: 'Frontend',
+    description:
+      'Interactive sneaker storefront built with React and Vite featuring colorway switching, size selection, and responsive product layouts.',
+    tech: ['React', 'Vite', 'Tailwind CSS', 'JavaScript'],
+    image: nikePreview,
+    liveUrl: 'https://nike-product-store.vercel.app/',
+    repoUrl: 'https://github.com/rahulteli16/Shoes-project',
+  },
+  {
+    id: 'makemytrip-travel-website',
+    title: 'MakeMyTrip (Responsive Travel Website)',
+    filter: 'Frontend',
+    description:
+      'Responsive travel booking UI inspired by MakeMyTrip with destination search, flight/hotel cards, and adaptive layouts.',
+    tech: ['HTML', 'CSS', 'JavaScript', 'Tailwind CSS'],
+    image: makemytripPreview,
+    liveUrl: 'https://make-my-trip1.netlify.app/',
+    repoUrl: 'https://github.com/rahulteli16/Shoes-project',
+  },
+  {
+    id: 'resume-categorization-nlp',
+    title: 'Resume Categorization using NLP',
+    filter: 'AI / ML',
+    description:
+      'Automated resume domain classifier built with Python, TF-IDF vectorization, and Scikit-learn ML models.',
+    tech: ['Python', 'NLP', 'Scikit-learn', 'Pandas', 'NLTK'],
+    image: nlpResumePreview,
+    liveUrl: 'https://resume-categories.streamlit.app/',
+    repoUrl: 'https://github.com/rahulteli16/Shoes-project',
+  },
+];

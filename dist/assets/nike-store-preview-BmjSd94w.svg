@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181B" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="shoeBody" x1="250" y1="180" x2="540" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4F4F5" />
+      <stop offset="100%" stop-color="#A1A1AA" />
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="800" height="520" rx="16" fill="url(#bg)" />
+  <circle cx="480" cy="250" r="220" fill="url(#glow)" />
+
+  <!-- Subtle Window Chrome -->
+  <rect x="28" y="24" width="744" height="472" rx="12" fill="#111114" stroke="#27272A" stroke-width="1.5" />
+  <line x1="28" y1="68" x2="772" y2="68" stroke="#27272A" stroke-width="1" />
+  <circle cx="52" cy="46" r="5" fill="#3F3F46" />
+  <circle cx="70" cy="46" r="5" fill="#3F3F46" />
+  <circle cx="88" cy="46" r="5" fill="#3F3F46" />
+
+  <!-- Top Nav Inside Preview -->
+  <rect x="130" y="40" width="56" height="12" rx="4" fill="#FAFAFA" fill-opacity="0.85" />
+  <rect x="330" y="42" width="38" height="8" rx="4" fill="#71717A" />
+  <rect x="384" y="42" width="44" height="8" rx="4" fill="#71717A" />
+  <rect x="444" y="42" width="36" height="8" rx="4" fill="#71717A" />
+  <rect x="692" y="38" width="56" height="18" rx="9" fill="#6366F1" fill-opacity="0.2" stroke="#6366F1" stroke-opacity="0.5" />
+
+  <!-- Left Product Copy Mock -->
+  <rect x="64" y="132" width="88" height="22" rx="11" fill="#6366F1" fill-opacity="0.16" />
+  <text x="80" y="147" fill="#A5B4FC" font-family="Inter, sans-serif" font-size="10" font-weight="600">NEW RELEASE</text>
+
+  <text x="64" y="195" fill="#FAFAFA" font-family="Inter, sans-serif" font-size="30" font-weight="700">Air Pulse</text>
+  <text x="64" y="229" fill="#A1A1AA" font-family="Inter, sans-serif" font-size="30" font-weight="700">Runner SE</text>
+
+  <rect x="64" y="252" width="210" height="8" rx="4" fill="#3F3F46" />
+  <rect x="64" y="268" width="172" height="8" rx="4" fill="#27272A" />
+
+  <!-- Price & Color Swatches -->
+  <text x="64" y="320" fill="#FAFAFA" font-family="JetBrains Mono, monospace" font-size="22" font-weight="600">$149.00</text>
+  <circle cx="74" cy="356" r="9" fill="#FAFAFA" stroke="#6366F1" stroke-width="2" />
+  <circle cx="102" cy="356" r="9" fill="#6366F1" />
+  <circle cx="130" cy="356" r="9" fill="#27272A" stroke="#52525B" stroke-width="1.5" />
+
+  <!-- CTA Button -->
+  <rect x="64" y="390" width="146" height="40" rx="10" fill="#FAFAFA" />
+  <text x="102" y="414" fill="#09090B" font-family="Inter, sans-serif" font-size="13" font-weight="600">Add to Bag</text>
+
+  <!-- Right Sneaker Showcase Card -->
+  <rect x="332" y="106" width="404" height="350" rx="16" fill="#18181B" stroke="#27272A" stroke-width="1.2" />
+  <ellipse cx="534" cy="365" rx="135" ry="18" fill="#000000" fill-opacity="0.45" />
+
+  <!-- Stylized Minimal Sneaker Silhouette -->
+  <path
+    d="M388 308 C402 272 436 250 472 246 L508 214 C518 206 534 212 544 226 C560 248 594 264 646 270 C672 273 686 290 684 312 C683 324 672 334 656 336 L404 336 C388 336 382 322 388 308 Z"
+    fill="url(#shoeBody)"
+  />
+  <!-- Midsole -->
+  <path
+    d="M386 322 C386 332 394 340 408 340 L654 340 C672 340 684 330 684 318 L684 312 C672 320 656 322 634 322 L410 322 C398 322 390 320 386 322 Z"
+    fill="#6366F1"
+  />
+  <!-- Swoosh-inspired Accent -->
+  <path
+    d="M454 292 C486 306 538 294 612 260 C556 296 496 318 450 302 C442 299 444 288 454 292 Z"
+    fill="#18181B"
+  />
+
+  <!-- Size Pills -->
+  <rect x="364" y="402" width="48" height="28" rx="7" fill="#27272A" />
+  <text x="380" y="420" fill="#A1A1AA" font-family="JetBrains Mono, monospace" font-size="11">US 8</text>
+  <rect x="422" y="402" width="48" height="28" rx="7" fill="#6366F1" fill-opacity="0.22" stroke="#6366F1" />
+  <text x="438" y="420" fill="#E0E7FF" font-family="JetBrains Mono, monospace" font-size="11">US 9</text>
+  <rect x="480" y="402" width="52" height="28" rx="7" fill="#27272A" />
+  <text x="494" y="420" fill="#A1A1AA" font-family="JetBrains Mono, monospace" font-size="11">US 10</text>
+</svg>
