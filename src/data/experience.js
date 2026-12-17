@@ -1,7 +1,7 @@
 export const experiences = [
   {
     id: 'learnsy-academy',
-    role: 'Frontend Developer Internship — Remote',
+    role: 'Fullstack Developer Internship — Remote',
     company: 'Learnsy Academy',
     mode: 'Internship',
     period: '22 Aug 2025 – 22 Oct 2025',

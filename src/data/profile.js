@@ -15,13 +15,9 @@ export const profile = {
     'https://mail.google.com/mail/?view=cm&fs=1&to=rahulteli740%40gmail.com',
   linkedin: 'https://linkedin.com/in/telirahul16',
   github: 'https://github.com/rahulteli16',
-  // Google Docs Resume links (replace the document ID if you ever switch to a new Drive doc)
-  resumeDriveUrl:
-    'https://docs.google.com/document/d/1DLkisnJ2kpE4f14vVzeYpTW0P-Um30ygF-V4LV2r--4/edit?usp=sharing',
-  resumeEmbedUrl:
-    'https://docs.google.com/document/d/1DLkisnJ2kpE4f14vVzeYpTW0P-Um30ygF-V4LV2r--4/preview',
-  resumeDownloadUrl:
-    'https://docs.google.com/document/d/1DLkisnJ2kpE4f14vVzeYpTW0P-Um30ygF-V4LV2r--4/export?format=pdf',
+  // Resume PDF stored in public/RAHUL TELI-Resume (1).pdf
+  resumePdfUrl: '/RAHUL%20TELI-Resume%20(1).pdf',
+  resumeDownloadName: 'Rahul-Teli-Resume.pdf',
   education: {
     institution: 'Silver Oak University',
     location: 'Ahmedabad, Gujarat, India',

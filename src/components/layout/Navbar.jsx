@@ -11,7 +11,7 @@ const NAV_LINKS = [
   { label: 'Contact', href: '#contact' },
 ];
 
-export function Navbar({ theme, onToggleTheme, onOpenResume }) {
+export function Navbar({ theme, onToggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
@@ -36,19 +36,19 @@ export function Navbar({ theme, onToggleTheme, onOpenResume }) {
         <div className="flex shrink-0 items-center gap-2 sm:gap-2.5">
           {/* Resume view & direct PDF download right to the left of the theme toggle */}
           <div className="inline-flex h-9 items-center overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
-            <button
-              type="button"
-              onClick={onOpenResume}
+            <a
+              href={profile.resumePdfUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex h-full items-center gap-1.5 px-2.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-50 hover:text-sky-600 dark:text-slate-200 dark:hover:bg-slate-800 dark:hover:text-sky-400 sm:px-3"
             >
               <FileText className="h-3.5 w-3.5 text-sky-500" />
               <span>Resume</span>
-            </button>
+            </a>
             <span className="h-4 w-px bg-slate-200 dark:bg-slate-800" aria-hidden="true" />
             <a
-              href={profile.resumeDownloadUrl}
-              target="_blank"
-              rel="noreferrer"
+              href={profile.resumePdfUrl}
+              download={profile.resumeDownloadName}
               aria-label="Download Resume PDF"
               title="Download Resume PDF"
               className="inline-flex h-full items-center justify-center px-2.5 text-slate-600 transition hover:bg-slate-50 hover:text-sky-600 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-sky-400"
