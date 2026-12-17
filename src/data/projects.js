@@ -14,7 +14,6 @@ export const projects = [
     tech: ['React', 'Tailwind CSS', 'JavaScript', 'HTML/CSS'],
     image: learnsyPreview,
     liveUrl: 'https://learnsyacademy.com/home',
-    repoUrl: '', // Company project — source code is private
   },
   {
     id: 'nike-product-store',
@@ -25,7 +24,6 @@ export const projects = [
     tech: ['React', 'Vite', 'Tailwind CSS', 'JavaScript'],
     image: nikePreview,
     liveUrl: 'https://nike-product-store.vercel.app/',
-    repoUrl: 'https://github.com/rahulteli16/Shoes-project',
   },
   {
     id: 'developer-portfolio',
@@ -35,8 +33,7 @@ export const projects = [
       'Modern, responsive developer portfolio built with React, Vite, and Tailwind CSS featuring dark/light theming, interactive filters, and direct Google Drive resume preview.',
     tech: ['React', 'Vite', 'Tailwind CSS', 'JavaScript'],
     image: portfolioPreview,
-    liveUrl: '', // Add your deployed portfolio URL here
-    repoUrl: '', // Add your GitHub portfolio repository URL here
+    liveUrl: 'https://rahulteli-portfolio.vercel.app/',
   },
   {
     id: 'makemytrip-travel-website',
@@ -47,7 +44,6 @@ export const projects = [
     tech: ['HTML', 'CSS', 'JavaScript', 'Tailwind CSS'],
     image: makemytripPreview,
     liveUrl: 'https://make-my-trip1.netlify.app/',
-    repoUrl: 'https://github.com/rahulteli16/Shoes-project',
   },
   {
     id: 'resume-categorization-nlp',
@@ -58,6 +54,5 @@ export const projects = [
     tech: ['Python', 'NLP', 'Scikit-learn', 'Pandas', 'NLTK'],
     image: nlpResumePreview,
     liveUrl: 'https://resume-categories.streamlit.app/',
-    repoUrl: 'https://github.com/rahulteli16/Shoes-project',
   },
 ];

@@ -8,8 +8,8 @@ export const profile = {
   intro:
     "I'm a Junior Frontend Developer with hands-on experience from a 2-month frontend internship. I work with HTML, CSS, Tailwind CSS, JavaScript, and React to build clean, responsive, and interactive web interfaces.",
   location: 'Ahmedabad, Gujarat, India',
-  phone: '+91-9143131646',
-  phoneHref: 'tel:+919143131646',
+  phone: '+91-9054174120',
+  phoneHref: 'tel:+919054174120',
   email: 'rahulteli740@gmail.com',
   gmailComposeUrl:
     'https://mail.google.com/mail/?view=cm&fs=1&to=rahulteli740%40gmail.com',
