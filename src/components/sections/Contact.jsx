@@ -13,10 +13,12 @@ import { profile } from '../../data/profile';
 import { useReveal } from '../../hooks/useReveal';
 import { SectionHeading } from '../ui/SectionHeading';
 
+const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${profile.email}`;
+
 export function Contact() {
   const [copied, setCopied] = useState(false);
   const [formState, setFormState] = useState({ name: '', email: '', message: '' });
-  const [mailLinks, setMailLinks] = useState(null);
+  const [status, setStatus] = useState('idle'); // 'idle' | 'sending' | 'success' | 'error'
   const [ref, visible] = useReveal();
 
   const handleCopyEmail = async () => {
@@ -29,19 +31,35 @@ export function Contact() {
     }
   };
 
-  const handleSubmit = (event) => {
+  const handleSubmit = async (event) => {
     event.preventDefault();
-    const subject = encodeURIComponent(`Portfolio Inquiry from ${formState.name}`);
-    const body = encodeURIComponent(
-      `Name: ${formState.name}\nEmail: ${formState.email}\n\n${formState.message}`
-    );
+    setStatus('sending');
 
-    const gmailUrl = `${profile.gmailComposeUrl}&su=${subject}&body=${body}`;
-    const mailtoUrl = `mailto:${profile.email}?subject=${subject}&body=${body}`;
+    try {
+      const response = await fetch(FORMSUBMIT_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: formState.name,
+          email: formState.email,
+          message: formState.message,
+          _subject: `Portfolio Inquiry from ${formState.name}`,
+          _template: 'table',
+        }),
+      });
 
-    window.open(gmailUrl, '_blank', 'noopener,noreferrer');
-    setMailLinks({ gmailUrl, mailtoUrl });
-    setFormState({ name: '', email: '', message: '' });
+      if (!response.ok) {
+        throw new Error('Submission failed');
+      }
+
+      setStatus('success');
+      setFormState({ name: '', email: '', message: '' });
+    } catch {
+      setStatus('error');
+    }
   };
 
   const socialIcons = [
@@ -197,24 +215,23 @@ export function Contact() {
           <div className="mt-5 flex flex-col items-stretch justify-between gap-3 sm:flex-row sm:flex-wrap sm:items-center">
             <button
               type="submit"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-sky-600 dark:bg-sky-500 dark:text-slate-950 dark:hover:bg-sky-400"
+              disabled={status === 'sending'}
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-sky-600 disabled:cursor-not-allowed disabled:opacity-60 dark:bg-sky-500 dark:text-slate-950 dark:hover:bg-sky-400"
             >
               <Send className="h-4 w-4" />
-              Send Message
+              {status === 'sending' ? 'Sending...' : 'Send Message'}
             </button>
 
-            {mailLinks && (
-              <div className="flex flex-wrap items-center gap-3 text-xs">
-                <span className="font-medium text-emerald-600 dark:text-emerald-400">
-                  Gmail compose opened.
-                </span>
-                <a
-                  href={mailLinks.mailtoUrl}
-                  className="font-semibold text-sky-600 underline hover:text-sky-500 dark:text-sky-400"
-                >
-                  Open default mail app
-                </a>
-              </div>
+            {status === 'success' && (
+              <p className="text-xs font-medium text-emerald-600 dark:text-emerald-400">
+                Message sent successfully! Thank you for reaching out.
+              </p>
+            )}
+
+            {status === 'error' && (
+              <p className="text-xs font-medium text-rose-600 dark:text-rose-400">
+                Unable to send right now. Please try again or email directly.
+              </p>
             )}
           </div>
         </form>

@@ -29,4 +29,9 @@ export const profile = {
     cgpa: '8.05',
     period: '2023 – 2026',
   },
+  school: {
+    institution: 'Rajasthan Hindi High School',
+    location: 'Ahmedabad, Gujarat, India',
+    period: '2011 – 2023',
+  },
 };

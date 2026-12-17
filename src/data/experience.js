@@ -1,13 +1,13 @@
 export const experiences = [
   {
     id: 'learnsy-academy',
-    role: 'Frontend Developer Internship',
+    role: 'Frontend Developer Internship — Remote',
     company: 'Learnsy Academy',
-    mode: 'Remote',
+    mode: 'Internship',
     period: '22 Aug 2025 – 22 Oct 2025',
     duration: '2 Months',
     summary:
-      'Built responsive UI components and interactive web views with React, Tailwind CSS, and modern JavaScript.',
+      'Worked at an ed-tech startup building responsive UI components and student career-guidance web pages for the Learnsy Academy platform using React, Tailwind CSS, and modern JavaScript.',
     tech: ['React', 'Tailwind CSS', 'JavaScript', 'HTML/CSS', 'Git/GitHub'],
   },
   {

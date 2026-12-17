@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="laBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324" />
+      <stop offset="100%" stop-color="#07090E" />
+    </linearGradient>
+    <linearGradient id="laAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="16" fill="url(#laBg)" />
+  <rect x="24" y="24" width="752" height="452" rx="12" fill="#0E121B" stroke="#1E293B" stroke-width="1.5" />
+  <line x1="24" y1="70" x2="776" y2="70" stroke="#1E293B" />
+
+  <!-- Top Navbar -->
+  <rect x="52" y="40" width="128" height="14" rx="4" fill="url(#laAccent)" />
+  <rect x="460" y="42" width="54" height="10" rx="5" fill="#64748B" />
+  <rect x="530" y="42" width="64" height="10" rx="5" fill="#64748B" />
+  <rect x="610" y="42" width="54" height="10" rx="5" fill="#64748B" />
+  <rect x="682" y="36" width="66" height="22" rx="11" fill="#38BDF8" fill-opacity="0.2" stroke="#38BDF8" />
+
+  <!-- Hero Banner -->
+  <text x="56" y="128" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="24" font-weight="700">AI-Powered Career Growth</text>
+  <text x="56" y="156" fill="#94A3B8" font-family="Inter, sans-serif" font-size="13">CV Analyser · Skill Assessment · Career Roadmaps</text>
+  <rect x="56" y="176" width="136" height="34" rx="9" fill="url(#laAccent)" />
+  <text x="80" y="198" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="12" font-weight="600">Explore Paths</text>
+
+  <!-- Feature Cards -->
+  <rect x="56" y="236" width="214" height="206" rx="12" fill="#111827" stroke="#1E293B" />
+  <rect x="74" y="256" width="40" height="40" rx="10" fill="#38BDF8" fill-opacity="0.16" />
+  <text x="74" y="324" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="15" font-weight="600">CV Analyser</text>
+  <rect x="74" y="344" width="174" height="8" rx="4" fill="#475569" />
+  <rect x="74" y="362" width="144" height="8" rx="4" fill="#334155" />
+  <rect x="74" y="394" width="120" height="24" rx="7" fill="#38BDF8" fill-opacity="0.15" />
+
+  <rect x="293" y="236" width="214" height="206" rx="12" fill="#111827" stroke="#1E293B" />
+  <rect x="311" y="256" width="40" height="40" rx="10" fill="#6366F1" fill-opacity="0.2" />
+  <text x="311" y="324" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="15" font-weight="600">Skill Assessment</text>
+  <rect x="311" y="344" width="174" height="8" rx="4" fill="#475569" />
+  <rect x="311" y="362" width="150" height="8" rx="4" fill="#334155" />
+  <rect x="311" y="394" width="120" height="24" rx="7" fill="#6366F1" fill-opacity="0.18" />
+
+  <rect x="530" y="236" width="214" height="206" rx="12" fill="#111827" stroke="#1E293B" />
+  <rect x="548" y="256" width="40" height="40" rx="10" fill="#10B981" fill-opacity="0.18" />
+  <text x="548" y="324" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="15" font-weight="600">Career Roadmap</text>
+  <rect x="548" y="344" width="174" height="8" rx="4" fill="#475569" />
+  <rect x="548" y="362" width="136" height="8" rx="4" fill="#334155" />
+  <rect x="548" y="394" width="120" height="24" rx="7" fill="#10B981" fill-opacity="0.18" />
+</svg>

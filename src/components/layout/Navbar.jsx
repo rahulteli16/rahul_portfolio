@@ -5,9 +5,9 @@ import { BrandLogo } from '../ui/BrandLogo';
 
 const NAV_LINKS = [
   { label: 'Experience', href: '#experience' },
-  { label: 'Education', href: '#education' },
   { label: 'Projects', href: '#projects' },
   { label: 'Skills', href: '#skills' },
+  { label: 'Education', href: '#education' },
   { label: 'Contact', href: '#contact' },
 ];
 
