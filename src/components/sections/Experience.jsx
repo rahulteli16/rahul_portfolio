@@ -11,7 +11,7 @@ export function Experience() {
     <section
       id="experience"
       ref={ref}
-      className={`border-t border-slate-200/80 py-12 transition-all duration-700 dark:border-slate-800/80 sm:py-20 ${
+      className={`py-12 transition-all duration-700 sm:py-20 ${
         visible ? 'translate-y-0 opacity-100' : 'translate-y-6 opacity-0'
       }`}
     >
