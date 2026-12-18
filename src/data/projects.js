@@ -1,8 +1,7 @@
-import learnsyPreview from '../assets/projects/learnsy-preview.svg';
-import makemytripPreview from '../assets/projects/makemytrip-preview.svg';
-import nikePreview from '../assets/projects/nike-store-preview.svg';
-import nlpResumePreview from '../assets/projects/nlp-resume-preview.svg';
-import portfolioPreview from '../assets/projects/portfolio-preview.svg';
+import learnsyPreview from '../assets/projects/learnsy-academy.png';
+import makemytripPreview from '../assets/projects/makemytrip.png';
+import nikePreview from '../assets/projects/nike-store.png';
+import portfolioPreview from '../assets/projects/portfolio-site.png';
 
 export const projects = [
   {
@@ -30,7 +29,7 @@ export const projects = [
     title: 'Personal Portfolio Website',
     filter: 'Frontend',
     description:
-      'Modern, responsive developer portfolio built with React, Vite, and Tailwind CSS featuring dark/light theming, interactive filters, and direct Google Drive resume preview.',
+      'Modern, responsive developer portfolio built with React, Vite, and Tailwind CSS featuring dark/light theming and direct PDF resume viewing.',
     tech: ['React', 'Vite', 'Tailwind CSS', 'JavaScript'],
     image: portfolioPreview,
     liveUrl: 'https://rahulteli-portfolio.vercel.app/',
@@ -44,15 +43,5 @@ export const projects = [
     tech: ['HTML', 'CSS', 'JavaScript', 'Tailwind CSS'],
     image: makemytripPreview,
     liveUrl: 'https://make-my-trip1.netlify.app/',
-  },
-  {
-    id: 'resume-categorization-nlp',
-    title: 'Resume Categorization using NLP',
-    filter: 'AI / ML',
-    description:
-      'Automated resume domain classifier built with Python, TF-IDF vectorization, and Scikit-learn ML models.',
-    tech: ['Python', 'NLP', 'Scikit-learn', 'Pandas', 'NLTK'],
-    image: nlpResumePreview,
-    liveUrl: 'https://resume-categories.streamlit.app/',
   },
 ];

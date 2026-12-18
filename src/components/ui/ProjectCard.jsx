@@ -4,16 +4,13 @@ import { Badge } from './Badge';
 export function ProjectCard({ project }) {
   return (
     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-card-light transition-all duration-300 hover:-translate-y-1 hover:border-sky-500/40 hover:shadow-xl hover:shadow-slate-900/5 dark:border-slate-800/90 dark:bg-card-dark dark:hover:border-sky-400/40 dark:hover:shadow-sky-950/20">
-      <div className="relative overflow-hidden border-b border-slate-200 bg-slate-950 dark:border-slate-800">
+      <div className="flex aspect-[16/9] w-full items-center justify-center overflow-hidden border-b border-slate-200 bg-slate-100 p-2 dark:border-slate-800 dark:bg-slate-950">
         <img
           src={project.image}
           alt={`${project.title} preview`}
-          className="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+          className="h-full w-full rounded-lg object-contain object-center transition-transform duration-500 group-hover:scale-[1.02]"
           loading="lazy"
         />
-        <span className="absolute right-3 top-3 rounded-full border border-white/15 bg-slate-950/75 px-2.5 py-0.5 font-mono text-[11px] font-medium text-sky-300 backdrop-blur-sm">
-          {project.filter}
-        </span>
       </div>
 
       <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">

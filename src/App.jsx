@@ -34,7 +34,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-surface-light text-slate-900 transition-colors duration-200 dark:bg-surface-dark dark:text-slate-100">
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
-      <main className="mx-auto w-full max-w-[1480px] px-4 sm:px-8 lg:px-12 xl:px-16">
+      <main className="mx-auto w-full max-w-[1480px] px-4 sm:px-8 lg:px-12 xl:px-16"> 
         <Hero />
         <Experience />
         <Projects />
