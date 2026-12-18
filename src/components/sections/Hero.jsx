@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
-import rahulAvatar from '../../assets/projects/rahul-avatar.jpg';
+import rahulPortrait from '../../assets/projects/rahul-portrait.jpg';
 import { profile } from '../../data/profile';
 
 export function Hero() {
@@ -92,9 +92,9 @@ export function Hero() {
 
         <div className="flex justify-center self-end lg:col-span-5 lg:justify-end">
           <img
-            src={rahulAvatar}
-            alt={`${profile.fullName} avatar`}
-            className="block h-auto w-full max-w-[290px] select-none object-cover object-top sm:max-w-[340px] lg:max-w-[385px]"
+            src={rahulPortrait}
+            alt={profile.fullName}
+            className="block h-auto w-full max-w-[300px] select-none object-cover object-top sm:max-w-[350px] lg:max-w-[400px]"
             style={{
               maskImage:
                 'linear-gradient(to right, transparent 0%, black 14%, black 88%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 12%, black 100%)',
