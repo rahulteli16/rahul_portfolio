@@ -5,7 +5,7 @@ export function Footer() {
 
   return (
     <footer className="border-t border-slate-200/80 py-7 dark:border-slate-800/80">
-      <div className="mx-auto w-full max-w-[1480px] px-5 text-center text-xs text-slate-500 dark:text-slate-400 sm:px-8 lg:px-12 xl:px-16">
+      <div className="mx-auto w-full px-4 text-center text-xs text-slate-500 dark:text-slate-400 sm:px-6 lg:px-10 xl:px-14">
         © {year} {profile.fullName}. All rights reserved.
       </div>
     </footer>

@@ -11,12 +11,12 @@ const NAV_LINKS = [
   { label: 'Contact', href: '#contact' },
 ];
 
-export function Navbar({ theme, onToggleTheme }) {
+export function Navbar({ theme, onToggleTheme, onOpenResume }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-surface-light/90 backdrop-blur-md dark:border-slate-800/80 dark:bg-surface-dark/90">
-      <div className="mx-auto flex h-16 w-full max-w-[1480px] items-center justify-between gap-3 px-4 sm:px-8 lg:px-12 xl:px-16">
+      <div className="mx-auto flex h-16 w-full items-center justify-between gap-3 px-4 sm:px-6 lg:px-10 xl:px-14">
         <a href="#top" aria-label="Rahul Teli Home" className="shrink-0">
           <BrandLogo />
         </a>
@@ -34,17 +34,16 @@ export function Navbar({ theme, onToggleTheme }) {
         </nav>
 
         <div className="flex shrink-0 items-center gap-2 sm:gap-2.5">
-          {/* Resume view & direct PDF download right to the left of the theme toggle */}
+          {/* Resume modal viewer & direct PDF download right to the left of the theme toggle */}
           <div className="inline-flex h-9 items-center overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
-            <a
-              href={profile.resumePdfUrl}
-              target="_blank"
-              rel="noopener noreferrer"
+            <button
+              type="button"
+              onClick={onOpenResume}
               className="inline-flex h-full items-center gap-1.5 px-2.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-50 hover:text-sky-600 dark:text-slate-200 dark:hover:bg-slate-800 dark:hover:text-sky-400 sm:px-3"
             >
               <FileText className="h-3.5 w-3.5 text-sky-500" />
               <span>Resume</span>
-            </a>
+            </button>
             <span className="h-4 w-px bg-slate-200 dark:bg-slate-800" aria-hidden="true" />
             <a
               href={profile.resumePdfUrl}

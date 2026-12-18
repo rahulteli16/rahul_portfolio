@@ -7,6 +7,7 @@ import { Experience } from './components/sections/Experience';
 import { Hero } from './components/sections/Hero';
 import { Projects } from './components/sections/Projects';
 import { Skills } from './components/sections/Skills';
+import { ResumeModal } from './components/ui/ResumeModal';
 
 function getInitialTheme() {
   if (typeof window === 'undefined') return 'dark';
@@ -16,6 +17,7 @@ function getInitialTheme() {
 
 export default function App() {
   const [theme, setTheme] = useState(getInitialTheme);
+  const [resumeOpen, setResumeOpen] = useState(false);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -33,8 +35,12 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-surface-light text-slate-900 transition-colors duration-200 dark:bg-surface-dark dark:text-slate-100">
-      <Navbar theme={theme} onToggleTheme={toggleTheme} />
-      <main className="mx-auto w-full max-w-[1480px] px-4 sm:px-8 lg:px-12 xl:px-16"> 
+      <Navbar
+        theme={theme}
+        onToggleTheme={toggleTheme}
+        onOpenResume={() => setResumeOpen(true)}
+      />
+      <main className="mx-auto w-full px-4 sm:px-6 lg:px-10 xl:px-14">
         <Hero />
         <Experience />
         <Projects />
@@ -43,6 +49,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <ResumeModal open={resumeOpen} onClose={() => setResumeOpen(false)} />
     </div>
   );
 }

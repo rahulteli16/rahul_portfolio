@@ -79,23 +79,23 @@ export function Contact() {
     >
       <SectionHeading title="Get in touch" />
 
-      <div className="grid gap-5 sm:gap-8 lg:grid-cols-12">
-        <div className="flex flex-col justify-between space-y-6 rounded-2xl border border-slate-200 bg-card-light p-5 dark:border-slate-800 dark:bg-card-dark sm:p-8 lg:col-span-5">
+      <div className="grid gap-6 sm:gap-8 lg:grid-cols-12">
+        <div className="flex flex-col justify-between space-y-6 rounded-2xl border border-slate-200 bg-card-light p-6 dark:border-slate-800 dark:bg-card-dark sm:p-8 lg:col-span-5 lg:p-9">
           <div>
-            <h3 className="text-lg font-bold text-slate-900 dark:text-white sm:text-xl">
+            <h3 className="text-xl font-bold text-slate-900 dark:text-white sm:text-2xl">
               Let&apos;s work together
             </h3>
-            <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+            <p className="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400 sm:text-base">
               Open to Junior Frontend Developer roles, internships, and collaborative web projects. Reach out directly via email, phone, or social links.
             </p>
 
-            <div className="mt-6 space-y-3 sm:mt-7 sm:space-y-4">
-              <div className="flex items-center justify-between gap-3 rounded-xl border border-slate-200/90 bg-surface-light px-3.5 py-3 dark:border-slate-800 dark:bg-surface-dark sm:px-4">
+            <div className="mt-6 space-y-3.5 sm:mt-8 sm:space-y-4">
+              <div className="flex items-center justify-between gap-3 rounded-xl border border-slate-200/90 bg-surface-light px-4 py-3.5 dark:border-slate-800 dark:bg-surface-dark">
                 <a
                   href={profile.gmailComposeUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex min-w-0 items-center gap-3 text-sm font-medium text-slate-800 transition hover:text-sky-600 dark:text-slate-200 dark:hover:text-sky-400"
+                  className="flex min-w-0 items-center gap-3 text-sm font-medium text-slate-800 transition hover:text-sky-600 dark:text-slate-200 dark:hover:text-sky-400 sm:text-base"
                 >
                   <Mail className="h-4 w-4 shrink-0 text-sky-500" />
                   <span className="truncate">{profile.email}</span>
@@ -117,13 +117,13 @@ export function Contact() {
 
               <a
                 href={profile.phoneHref}
-                className="flex items-center gap-3 rounded-xl border border-slate-200/90 bg-surface-light px-3.5 py-3 text-sm font-medium text-slate-800 transition hover:border-sky-500/40 hover:text-sky-600 dark:border-slate-800 dark:bg-surface-dark dark:text-slate-200 dark:hover:border-sky-400/40 dark:hover:text-sky-400 sm:px-4"
+                className="flex items-center gap-3 rounded-xl border border-slate-200/90 bg-surface-light px-4 py-3.5 text-sm font-medium text-slate-800 transition hover:border-sky-500/40 hover:text-sky-600 dark:border-slate-800 dark:bg-surface-dark dark:text-slate-200 dark:hover:border-sky-400/40 dark:hover:text-sky-400 sm:text-base"
               >
                 <Phone className="h-4 w-4 shrink-0 text-sky-500" />
                 <span>{profile.phone}</span>
               </a>
 
-              <div className="flex items-center gap-3 rounded-xl border border-slate-200/90 bg-surface-light px-3.5 py-3 text-sm text-slate-600 dark:border-slate-800 dark:bg-surface-dark dark:text-slate-400 sm:px-4">
+              <div className="flex items-center gap-3 rounded-xl border border-slate-200/90 bg-surface-light px-4 py-3.5 text-sm text-slate-600 dark:border-slate-800 dark:bg-surface-dark dark:text-slate-400 sm:text-base">
                 <MapPin className="h-4 w-4 shrink-0 text-sky-500" />
                 <span>{profile.location}</span>
               </div>
@@ -154,13 +154,13 @@ export function Contact() {
 
         <form
           onSubmit={handleSubmit}
-          className="rounded-2xl border border-slate-200 bg-card-light p-5 dark:border-slate-800 dark:bg-card-dark sm:p-8 lg:col-span-7"
+          className="rounded-2xl border border-slate-200 bg-card-light p-6 dark:border-slate-800 dark:bg-card-dark sm:p-8 lg:col-span-7 lg:p-9"
         >
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="grid gap-5 sm:grid-cols-2">
             <div>
               <label
                 htmlFor="contact-name"
-                className="mb-1.5 block text-xs font-medium text-slate-700 dark:text-slate-300"
+                className="mb-2 block text-xs font-medium text-slate-700 dark:text-slate-300 sm:text-sm"
               >
                 Your Name
               </label>
@@ -171,14 +171,14 @@ export function Contact() {
                 value={formState.name}
                 onChange={(e) => setFormState({ ...formState, name: e.target.value })}
                 placeholder="Your name"
-                className="w-full rounded-xl border border-slate-200 bg-surface-light px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 dark:border-slate-800 dark:bg-surface-dark dark:text-slate-100"
+                className="w-full rounded-xl border border-slate-200 bg-surface-light px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 dark:border-slate-800 dark:bg-surface-dark dark:text-slate-100 sm:text-base"
               />
             </div>
 
             <div>
               <label
                 htmlFor="contact-email"
-                className="mb-1.5 block text-xs font-medium text-slate-700 dark:text-slate-300"
+                className="mb-2 block text-xs font-medium text-slate-700 dark:text-slate-300 sm:text-sm"
               >
                 Your Email
               </label>
@@ -189,26 +189,26 @@ export function Contact() {
                 value={formState.email}
                 onChange={(e) => setFormState({ ...formState, email: e.target.value })}
                 placeholder="you@company.com"
-                className="w-full rounded-xl border border-slate-200 bg-surface-light px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 dark:border-slate-800 dark:bg-surface-dark dark:text-slate-100"
+                className="w-full rounded-xl border border-slate-200 bg-surface-light px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 dark:border-slate-800 dark:bg-surface-dark dark:text-slate-100 sm:text-base"
               />
             </div>
           </div>
 
-          <div className="mt-4">
+          <div className="mt-5">
             <label
               htmlFor="contact-message"
-              className="mb-1.5 block text-xs font-medium text-slate-700 dark:text-slate-300"
+              className="mb-2 block text-xs font-medium text-slate-700 dark:text-slate-300 sm:text-sm"
             >
               Message
             </label>
             <textarea
               id="contact-message"
-              rows={5}
+              rows={6}
               required
               value={formState.message}
               onChange={(e) => setFormState({ ...formState, message: e.target.value })}
               placeholder="Write your message..."
-              className="w-full resize-none rounded-xl border border-slate-200 bg-surface-light px-4 py-3 text-sm text-slate-900 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 dark:border-slate-800 dark:bg-surface-dark dark:text-slate-100"
+              className="w-full resize-none rounded-xl border border-slate-200 bg-surface-light px-4 py-3.5 text-sm text-slate-900 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 dark:border-slate-800 dark:bg-surface-dark dark:text-slate-100 sm:text-base"
             />
           </div>
 
